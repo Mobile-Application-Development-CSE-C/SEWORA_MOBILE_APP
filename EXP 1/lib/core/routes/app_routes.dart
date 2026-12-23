@@ -1,14 +1,10 @@
 import 'package:material_ui/material_ui.dart';
-import '../../features/auth/models/user_model.dart';
 import '../../features/auth/screens/forgot_password_screen.dart';
 import '../../features/auth/screens/login_screen.dart';
 import '../../features/auth/screens/register_screen.dart';
-import '../../features/bookings/screens/booking_list_screen.dart';
-import '../../features/dashboard/screens/customer_dashboard_screen.dart';
 import '../../features/landing/screens/landing_screen.dart';
-import '../../features/tailor_dashboard/screens/tailor_dashboard_screen.dart';
 
-/// Named route constants and smooth page transitions for SEWORA.
+/// Standalone routes for EXP 1 (Landing & Authentication).
 class AppRoutes {
   AppRoutes._();
 
@@ -18,7 +14,6 @@ class AppRoutes {
   static const String forgotPassword = '/forgot-password';
   static const String customerDashboard = '/customer-dashboard';
   static const String tailorDashboard = '/tailor-dashboard';
-  static const String bookings = '/bookings';
 
   static Route<dynamic> onGenerateRoute(RouteSettings settings) {
     switch (settings.name) {
@@ -31,19 +26,8 @@ class AppRoutes {
       case forgotPassword:
         return _buildRoute(const ForgotPasswordScreen(), settings);
       case customerDashboard:
-        final user = settings.arguments as UserModel?;
-        return _buildRoute(
-          CustomerDashboardScreen(user: user),
-          settings,
-        );
       case tailorDashboard:
-        final user = settings.arguments as UserModel?;
-        return _buildRoute(
-          TailorDashboardScreen(user: user),
-          settings,
-        );
-      case bookings:
-        return _buildRoute(const BookingListScreen(), settings);
+        return _buildRoute(const LandingScreen(), settings);
       default:
         return _buildRoute(const LandingScreen(), settings);
     }
