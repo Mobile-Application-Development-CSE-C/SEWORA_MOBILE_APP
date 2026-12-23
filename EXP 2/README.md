@@ -30,7 +30,7 @@ To develop responsive user interfaces using Flutter layout managers (`Scaffold`,
 > **Note**: This experiment shares the unified Flutter project at the repository root (`pubspec.yaml`, `android/`, `assets/`, `backend/`).
 
 ## Output Screenshots
-- Customer & Tailor Dashboards are integrated into the unified SEWORA application (`screenshots/`).
+- Customer & Tailor Dashboards are integrated into the unified SEWORA application (`output/`).
 
 ## Result
 The Customer Dashboard and Tailor Dashboard were successfully implemented using Flutter layout managers and event listeners.

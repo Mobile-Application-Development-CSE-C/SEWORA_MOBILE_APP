@@ -30,10 +30,10 @@ To design and implement a basic Landing Page and Authentication (Login, Registra
 
 ## Output Screenshots
 ### Landing Page
-![Landing Page](screenshots/landing.png)
+![Landing Page](output/landing.png)
 
 ### Login Screen
-![Login Screen](screenshots/login.png)
+![Login Screen](output/login.png)
 
 ## Result
 The Landing Page and Authentication (Login, Register, Forgot Password) screens were successfully implemented and verified in the SEWORA Flutter application.
