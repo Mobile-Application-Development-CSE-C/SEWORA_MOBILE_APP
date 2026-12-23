@@ -328,6 +328,11 @@ class _TailorDashboardScreenState extends State<TailorDashboardScreen> {
             : Text(_tabTitles[_currentIndex]),
         actions: [
           IconButton(
+            tooltip: 'Tailor Bookings (MongoDB)',
+            onPressed: () => Navigator.pushNamed(context, AppRoutes.bookings),
+            icon: const Icon(LucideIcons.calendarCheck, size: 19),
+          ),
+          IconButton(
             tooltip: 'Refresh from Server',
             onPressed: _loadDashboard,
             icon: const Icon(LucideIcons.refreshCw, size: 19),

@@ -3,6 +3,7 @@ import '../../features/auth/models/user_model.dart';
 import '../../features/auth/screens/forgot_password_screen.dart';
 import '../../features/auth/screens/login_screen.dart';
 import '../../features/auth/screens/register_screen.dart';
+import '../../features/bookings/screens/booking_list_screen.dart';
 import '../../features/dashboard/screens/customer_dashboard_screen.dart';
 import '../../features/landing/screens/landing_screen.dart';
 import '../../features/tailor_dashboard/screens/tailor_dashboard_screen.dart';
@@ -17,6 +18,7 @@ class AppRoutes {
   static const String forgotPassword = '/forgot-password';
   static const String customerDashboard = '/customer-dashboard';
   static const String tailorDashboard = '/tailor-dashboard';
+  static const String bookings = '/bookings';
 
   static Route<dynamic> onGenerateRoute(RouteSettings settings) {
     switch (settings.name) {
@@ -40,6 +42,8 @@ class AppRoutes {
           TailorDashboardScreen(user: user),
           settings,
         );
+      case bookings:
+        return _buildRoute(const BookingListScreen(), settings);
       default:
         return _buildRoute(const LandingScreen(), settings);
     }

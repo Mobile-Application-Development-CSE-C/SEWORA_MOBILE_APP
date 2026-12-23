@@ -36,4 +36,8 @@ class ApiConstants {
   static String get tailorWorkload => '$baseUrl/tailor/workload';
   static String get tailorCustomers => '$baseUrl/tailor/customers';
   static String get tailorEarnings => '$baseUrl/tailor/earnings';
+
+  // EXP 3: Tailor Booking Management endpoints
+  static String get bookings => '$baseUrl/bookings';
+  static String bookingById(String id) => '$baseUrl/bookings/$id';
 }

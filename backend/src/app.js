@@ -2,6 +2,7 @@ const express = require('express');
 const cors = require('cors');
 const authRoutes = require('./routes/authRoutes');
 const tailorRoutes = require('./routes/tailorRoutes');
+const bookingRoutes = require('./routes/bookingRoutes');
 
 const app = express();
 
@@ -18,6 +19,7 @@ app.get('/api/health', (_req, res) => {
 
 app.use('/api/auth', authRoutes);
 app.use('/api/tailor', tailorRoutes);
+app.use('/api/bookings', bookingRoutes);
 
 app.use((_req, res) => {
   res.status(404).json({

@@ -1,17 +1,36 @@
-# sewora
+# SEWORA – Smart Tailor Booking & Workload Management System
 
-A new Flutter project.
+Mobile Application Development (MAD) academic repository organized by experiment, with the unified Flutter + Node.js/Express/MongoDB application at the repository root.
 
-## Getting Started
+## Experiments
 
-This project is a starting point for a Flutter application.
+| Experiment | Title | Documentation |
+| --- | --- | --- |
+| **EXP 1** | Implement an Application with Basic Login and Landing Page Creation | [EXP 1/README.md](EXP%201/README.md) |
+| **EXP 2** | Develop an Application That Uses Layout Managers and Event Listeners | [EXP 2/README.md](EXP%202/README.md) |
+| **EXP 3** | Develop an Application That Makes Use of Databases (MongoDB + Express REST API) | [EXP 3/README.md](EXP%203/README.md) |
+| **EXP 4** | Upcoming Experiment | `EXP 4/` |
+| **EXP 5** | Upcoming Experiment | `EXP 5/` |
 
-A few resources to get you started if this is your first Flutter project:
+## Repository Structure
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```text
+SEWORA_MOBILE_APP/
+├── EXP 1/
+│   └── README.md
+├── EXP 2/
+│   └── README.md
+├── EXP 3/
+│   └── README.md
+├── EXP 4/
+│   └── .gitkeep
+├── EXP 5/
+│   └── .gitkeep
+├── android/
+├── assets/
+├── backend/
+├── lib/
+├── test/
+├── pubspec.yaml
+└── README.md
+```

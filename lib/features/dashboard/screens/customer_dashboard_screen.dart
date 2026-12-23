@@ -174,6 +174,11 @@ class _CustomerDashboardScreenState extends State<CustomerDashboardScreen> {
             ? const SeworaLogo(iconSize: 32, fontSize: 18)
             : Text(_tabTitles[_currentIndex]),
         actions: [
+          IconButton(
+            tooltip: 'Tailor Bookings (MongoDB)',
+            onPressed: () => Navigator.pushNamed(context, AppRoutes.bookings),
+            icon: const Icon(LucideIcons.calendarCheck, size: 19),
+          ),
           Container(
             margin: const EdgeInsets.symmetric(vertical: 10),
             padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
