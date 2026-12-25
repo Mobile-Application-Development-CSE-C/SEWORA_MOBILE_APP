@@ -300,7 +300,7 @@ class _BookingFormScreenState extends State<BookingFormScreen> {
                     },
                   ),
                   const SizedBox(height: 22),
-                  SeworaButton(
+                  SeworaGradientButton(
                     label: _isEditing ? 'Update Booking' : 'Save Booking',
                     icon: _isEditing ? LucideIcons.check : LucideIcons.plus,
                     isLoading: _isSaving,

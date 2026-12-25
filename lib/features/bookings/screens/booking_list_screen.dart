@@ -173,7 +173,7 @@ class _BookingListScreenState extends State<BookingListScreen> {
                 style: const TextStyle(color: SeworaColors.textMutedPurple),
               ),
               const SizedBox(height: 16),
-              SeworaButton(
+              SeworaGradientButton(
                 label: 'Retry',
                 icon: LucideIcons.refreshCw,
                 onPressed: _loadBookings,
