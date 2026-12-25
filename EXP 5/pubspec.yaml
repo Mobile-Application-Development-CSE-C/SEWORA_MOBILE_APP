@@ -1,0 +1,25 @@
+name: sewora
+description: "SEWORA - EXP 5: Multithreading with Dart Isolates"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  google_fonts: ^6.2.1
+  cupertino_icons: ^1.0.8
+  lucide_icons_flutter: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
